@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pymupdf
+python-multipart
+pytest
+httpx
+pytesseract
+pillow

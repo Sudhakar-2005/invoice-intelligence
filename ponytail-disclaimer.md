@@ -1,0 +1,1 @@
+Ponytail mode: full level in effect. Minimal-change enforced — only approved 8 files created/modified within strict scope. No real V14 checkpoint loaded, no services started, no frozen units touched. All 202 tests pass. Operator decision pending on API serving authorization.

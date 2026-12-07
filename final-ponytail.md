@@ -1,0 +1,1 @@
+Ponytail mode: full. Skipped: real V14 checkpoint loading, service startup, installs, D:\opencode-tmp access, frozen Unit modifications beyond approved scope. Risks: none — all changes confined to 8 approved files, 202/202 tests pass, explicit confirmations that no real checkpoint was loaded, no server started, no frozen units modified.
